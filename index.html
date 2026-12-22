@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Travels | A Special Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div id="password-screen">
+    <div class="password-box">
+        <div class="lock-icon">🔐</div>
+
+        <p class="small-title">A SPECIAL SURPRISE</p>
+        <h1>A Little Surprise!</h1>
+
+        <p>Someone special prepared something for you ❤️</p>
+
+        <input
+            type="password"
+            id="site-password"
+            placeholder="Enter your secret password"
+        >
+
+        <button onclick="unlockWebsite()">Unlock ❤️</button>
+
+        <p id="password-error"></p>
+    </div>
+</div>
+
+
+<!-- PAGE 1: AIRPORT WELCOME -->
+<section id="welcomePage" class="page welcome-page">
+
+    <div class="airport-card">
+
+        <p class="small-title">A SPECIAL ARRIVAL</p>
+
+        <h1>Someone Special<br>Is Coming Home!</h1>
+
+        <p class="subtitle">
+            A little surprise is waiting for you...
+        </p>
+
+        <div class="flight-box">
+
+            <div>
+                <h2>RUH</h2>
+                <p>Riyadh 🇸🇦</p>
+            </div>
+
+            <div class="flight-line">
+                <span>✈</span>
+                <hr>
+            </div>
+
+            <div>
+                <h2>CMB</h2>
+                <p>Colombo 🇱🇰</p>
+            </div>
+
+        </div>
+
+        <p class="flight-status">✦ SPECIAL PASSENGER ✦</p>
+
+        <h3>WELCOME, NUTHAIS</h3>
+
+        <button onclick="startJourney()">
+            Begin Your Journey →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- PAGE 2: FLIGHT JOURNEY -->
+<section id="journeyPage" class="page journey-page hidden">
+
+    <div class="journey-content">
+
+        <p class="small-title">YOUR JOURNEY</p>
+
+        <h1>From Riyadh to Sri Lanka</h1>
+
+        <p class="subtitle">
+            Every journey brings a beautiful story.
+        </p>
+
+        <div class="sky">
+
+            <div class="cloud cloud-one">☁</div>
+
+            <div class="cloud cloud-two">☁</div>
+
+            <div class="plane">✈</div>
+
+        </div>
+
+        <div class="route">
+
+            <span>🇸🇦 Riyadh</span>
+
+            <span>✦ ✦ ✦</span>
+
+            <span>Sri Lanka 🇱🇰</span>
+
+        </div>
+
+        <p class="message">
+            Your destination is special,<br>
+            but the people waiting for you make it even more special.
+        </p>
+
+        <button onclick="showLetter()">
+            Continue →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- PAGE 3: ENVELOPE -->
+<section id="letterPage" class="page letter-page hidden">
+
+    <div class="letter-content">
+
+        <p class="small-title">A LITTLE SOMETHING FOR YOU</p>
+
+        <h1>You Have a Letter!</h1>
+
+        <p class="subtitle">
+            There's a little message waiting inside.
+        </p>
+
+        <div class="envelope" onclick="openLetter()">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper">
+                <span>💌</span>
+                <p>For You</p>
+            </div>
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+        </div>
+
+        <p class="click-text">
+            Tap the envelope to open it
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- PAGE 4: PERSONAL LETTER -->
+<section id="messagePage" class="page message-page hidden">
+
+    <div class="message-card">
+
+        <p class="small-title">A MESSAGE FROM THE HEART</p>
+
+        <h1>Dear Nuthais,</h1>
+
+        <div class="letter-text">
+
+            <p>
+                Some journeys are more special than others,
+                and this one is definitely one of them.
+            </p>
+
+            <p>
+                After all this time, you're finally coming
+                back to Sri Lanka. I hope this journey brings
+                you happiness, beautiful memories and peaceful moments.
+            </p>
+
+            <p>
+                May every mile be safe, every moment be joyful,
+                and every new memory be unforgettable.
+            </p>
+
+            <p>
+                Take care, enjoy every moment,
+                and have a wonderful holiday!
+            </p>
+
+            <h3>With love ❤️</h3>
+
+        </div>
+
+        <button onclick="finalWelcome()">
+            One Last Surprise →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- PAGE 5: FINAL WELCOME -->
+<section id="finalPage" class="page final-page hidden">
+
+    <div class="final-content">
+
+        <div class="stars">✦ ✧ ✦ ✧ ✦</div>
+
+        <h1>Finally, You're Here!</h1>
+
+        <h2>WELCOME TO SRI LANKA 🇱🇰</h2>
+
+        <p>Your special journey has brought you home.</p>
+
+        <p class="final-message">
+            Here's to beautiful moments,<br>
+            unforgettable memories and happy days ahead.
+        </p>
+
+        <div class="heart">♥</div>
+
+        <h2 class="love-message">I LOVE YOU ❤️</h2>
+
+        <p class="signature">Made especially for you ❤️</p>
+
+    </div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

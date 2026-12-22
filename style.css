@@ -1,0 +1,459 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #07172b;
+    color: #ffffff;
+}
+
+.page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 6vw, 55px);
+    margin: 20px 0;
+}
+
+.small-title {
+    color: #d9b879;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: #c5cfdd;
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+button {
+    background: #d9b879;
+    color: #07172b;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f2d49a;
+    transform: translateY(-3px);
+}
+
+
+/* PASSWORD SCREEN */
+
+#password-screen {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #102d48, #07172b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    padding: 20px;
+    text-align: center;
+}
+
+.password-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px 25px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #b99a64;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.lock-icon {
+    font-size: 45px;
+}
+
+.password-box h1 {
+    color: #e8ca91;
+    font-size: 32px;
+}
+
+.password-box p {
+    color: #c5cfdd;
+    line-height: 1.8;
+}
+
+.password-box input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: 1px solid #b99a64;
+    border-radius: 10px;
+    background: #07172b;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.password-box input::placeholder {
+    color: #c5cfdd;
+}
+
+.password-box button {
+    width: 100%;
+}
+
+#password-error {
+    color: #ffaaaa !important;
+    margin-top: 12px;
+}
+
+
+/* WELCOME PAGE */
+
+.welcome-page {
+    background:
+        linear-gradient(rgba(4, 17, 35, 0.82), rgba(4, 17, 35, 0.92)),
+        linear-gradient(135deg, #163451, #07172b);
+}
+
+.airport-card {
+    max-width: 700px;
+    width: 100%;
+    padding: 50px 25px;
+    border: 1px solid #b99a64;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.flight-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin: 45px 0;
+}
+
+.flight-box h2 {
+    font-size: 35px;
+    color: #e4c68f;
+}
+
+.flight-box p {
+    color: #c5cfdd;
+    font-size: 13px;
+}
+
+.flight-line {
+    width: 100px;
+}
+
+.flight-line span {
+    font-size: 28px;
+    color: #e4c68f;
+}
+
+.flight-line hr {
+    border: none;
+    border-top: 1px dashed #d9b879;
+    margin-top: 8px;
+}
+
+.flight-status {
+    color: #d9b879;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.airport-card h3 {
+    margin-top: 20px;
+    letter-spacing: 5px;
+}
+
+
+/* JOURNEY PAGE */
+
+.journey-page {
+    background: linear-gradient(140deg, #102d48, #07172b);
+}
+
+.journey-content {
+    max-width: 800px;
+    width: 100%;
+}
+
+.sky {
+    position: relative;
+    height: 200px;
+    background: linear-gradient(#315b79, #8a9ba8);
+    border-radius: 20px;
+    margin: 40px 0 25px;
+    overflow: hidden;
+}
+
+.plane {
+    position: absolute;
+    top: 75px;
+    left: -60px;
+    font-size: 55px;
+    animation: fly 6s linear infinite;
+}
+
+.cloud {
+    position: absolute;
+    font-size: 55px;
+    color: white;
+    opacity: 0.8;
+}
+
+.cloud-one {
+    top: 30px;
+    left: 20%;
+}
+
+.cloud-two {
+    top: 110px;
+    right: 15%;
+}
+
+@keyframes fly {
+    from {
+        left: -60px;
+    }
+
+    to {
+        left: 110%;
+    }
+}
+
+.route {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #e4c68f;
+    font-size: 14px;
+    margin: 20px 0;
+}
+
+.message {
+    color: #c5cfdd;
+    line-height: 2;
+    margin-top: 30px;
+}
+
+
+/* ENVELOPE PAGE */
+
+.letter-page {
+    background: linear-gradient(140deg, #1b3550, #07172b);
+}
+
+.envelope {
+    width: 220px;
+    height: 145px;
+    position: relative;
+    margin: 65px auto 30px;
+    cursor: pointer;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #d9b879;
+    border-radius: 5px;
+}
+
+.letter-paper {
+    position: absolute;
+    width: 180px;
+    height: 120px;
+    background: #fffaf0;
+    color: #10243b;
+    left: 20px;
+    top: -35px;
+    padding: 20px;
+    transition: 0.7s;
+    border-radius: 5px;
+}
+
+.letter-paper span {
+    font-size: 35px;
+}
+
+.envelope-front {
+    position: absolute;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    border-left: 110px solid transparent;
+    border-right: 110px solid transparent;
+    border-bottom: 80px solid #c29c5c;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-left: 110px solid transparent;
+    border-right: 110px solid transparent;
+    border-top: 85px solid #e6c98f;
+    transform-origin: top;
+    transition: 0.5s;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope.open .letter-paper {
+    transform: translateY(-75px);
+}
+
+.click-text {
+    color: #d9b879;
+    font-size: 13px;
+}
+
+
+/* MESSAGE PAGE */
+
+.message-page {
+    background: linear-gradient(135deg, #112d48, #07172b);
+}
+
+.message-card {
+    max-width: 650px;
+    width: 100%;
+    padding: 45px 30px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid #b99a64;
+    border-radius: 20px;
+}
+
+.message-card h1 {
+    color: #e8ca91;
+}
+
+.letter-text {
+    color: #d7dfeb;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.letter-text p {
+    margin: 20px 0;
+}
+
+.letter-text h3 {
+    color: #e8ca91;
+    margin-top: 30px;
+}
+
+
+/* FINAL PAGE */
+
+.final-page {
+    background:
+        radial-gradient(circle at center, #254967, #07172b 75%);
+}
+
+.final-content {
+    max-width: 750px;
+}
+
+.final-content h1 {
+    color: #f0d49b;
+}
+
+.final-content h2 {
+    letter-spacing: 3px;
+    font-size: 19px;
+}
+
+.final-content p {
+    color: #d7dfeb;
+    margin-top: 25px;
+    line-height: 2;
+}
+
+.stars {
+    color: #e4c68f;
+    letter-spacing: 15px;
+    font-size: 25px;
+}
+
+.heart {
+    font-size: 55px;
+    color: #e4c68f;
+    margin-top: 30px;
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.signature {
+    color: #e4c68f !important;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .airport-card {
+        padding: 40px 15px;
+    }
+
+    .flight-box {
+        gap: 12px;
+    }
+
+    .flight-box h2 {
+        font-size: 27px;
+    }
+
+    .flight-line {
+        width: 65px;
+    }
+
+    .route {
+        font-size: 11px;
+    }
+
+    .message-card {
+        padding: 35px 20px;
+    }
+
+    .letter-text {
+        font-size: 13px;
+    }
+
+    .password-box {
+        padding: 35px 20px;
+    }
+
+}
